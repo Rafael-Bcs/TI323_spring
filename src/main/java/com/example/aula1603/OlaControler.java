@@ -18,5 +18,10 @@ public class OlaControler {
 	public String getOla(){
 		return "Ola para voce :)";
 	}
+
+	@GetMapping("/ola/{nome}")
+	public String getMethodName(@PathVariable String param){
+		return "ola,Sr(a) " + param + "!!";
+	}
 	
 }
