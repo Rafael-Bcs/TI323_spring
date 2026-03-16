@@ -20,8 +20,8 @@ public class OlaControler {
 	}
 
 	@GetMapping("/ola/{nome}")
-	public String getMethodName(@PathVariable String param){
-		return "ola,Sr(a) " + param + "!!";
+	public String getMethodName(@PathVariable String nome){
+		return "ola,Sr(a) " + nome + "!!";
 	}
 	
 }
