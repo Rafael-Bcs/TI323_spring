@@ -1,0 +1,15 @@
+import org.springframework.boot.*;
+import org.springframework.web.bind.anotation.*;
+
+
+@RestControler
+@RequestMapping("/")
+public class OlaControler {
+
+	//tela na raiz
+	@GetMapping("/ola")
+	public String ola(){
+		return "Alo Mundo de TI...";
+	}
+
+}
